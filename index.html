@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Interactive Pricing Component</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="container">
+
+    <!-- Heading Section -->
+    <section class="heading">
+
+      <div class="circles">
+        <img src="images/pattern-circles.svg" alt="circles pattern">
+      </div>
+
+      <h1>Simple, traffic-based pricing</h1>
+
+      <p>
+        Sign-up for our 30-day trial.<br>
+        No credit card required.
+      </p>
+
+    </section>
+
+    <!-- Pricing Card -->
+    <section class="pricing-card">
+
+      <!-- Top Section -->
+      <div class="top-section">
+
+        <div class="pageviews-price">
+
+          <p class="pageviews" id="pageviews">
+            100K PAGEVIEWS
+          </p>
+
+          <div class="price-box desktop-price">
+
+            <span class="price" id="price">
+              $16.00
+            </span>
+
+            <span class="month">
+              / month
+            </span>
+
+          </div>
+
+        </div>
+
+        <!-- Slider -->
+        <div class="slider-container">
+
+          <input type="range" min="0" max="4" value="2" class="slider" id="slider">
+
+        </div>
+
+        <!-- Mobile Price -->
+        <div class="price-box mobile-price">
+
+          <span class="price" id="mobile-price">
+            $16.00
+          </span>
+
+          <span class="month">
+            / month
+          </span>
+
+        </div>
+
+        <!-- Billing -->
+        <div class="billing">
+
+          <span class="billing-text">
+            Monthly Billing
+          </span>
+
+          <label class="switch">
+
+            <input type="checkbox" id="billing-toggle">
+
+            <span class="toggle-slider"></span>
+
+          </label>
+
+          <span class="billing-text">
+            Yearly Billing
+          </span>
+
+          <span class="discount desktop-discount">
+            25% discount
+          </span>
+
+          <span class="discount mobile-discount">
+            -25%
+          </span>
+
+        </div>
+
+      </div>
+
+      <!-- Bottom Section -->
+      <div class="bottom-section">
+
+        <ul class="features">
+
+          <li>
+            <img src="images/icon-check.svg" alt="check icon">
+            Unlimited websites
+          </li>
+
+          <li>
+            <img src="images/icon-check.svg" alt="check icon">
+            100% data ownership
+          </li>
+
+          <li>
+            <img src="images/icon-check.svg" alt="check icon">
+            Email reports
+          </li>
+
+        </ul>
+
+        <button class="trial-btn" id="trial-btn">
+          Start my trial
+        </button>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Success Popup -->
+  <div class="popup-overlay" id="popup-overlay">
+
+    <div class="popup-card">
+
+      <div class="success-icon">
+        ✓
+      </div>
+
+      <h2>Trial Started!</h2>
+
+      <p class="popup-text">
+        Your 30-day free trial has been activated successfully.
+      </p>
+
+      <div class="popup-plan">
+
+        <span id="popup-views">
+          100K PAGEVIEWS
+        </span>
+
+        <span id="popup-price">
+          $16.00/month
+        </span>
+
+      </div>
+
+      <button class="close-popup" id="close-popup">
+        Continue
+      </button>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>

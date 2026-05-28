@@ -1,0 +1,456 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Manrope", sans-serif;
+    background:
+        url("images/bg-pattern.svg") no-repeat top left,
+        hsl(230, 100%, 99%);
+    color: hsl(225, 20%, 60%);
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    padding: 70px 24px 40px;
+}
+
+.heading {
+    position: relative;
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.circles {
+    position: absolute;
+    top: -38px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 0;
+}
+
+.heading h1,
+.heading p {
+    position: relative;
+    z-index: 1;
+}
+
+.heading h1 {
+    margin-bottom: 10px;
+    font-size: 28px;
+    font-weight: 800;
+    color: hsl(227, 35%, 25%);
+}
+
+.heading p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.pricing-card {
+    width: 100%;
+    max-width: 540px;
+    margin: 0 auto;
+    background: hsl(0, 0%, 100%);
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(127, 137, 185, 0.15);
+    overflow: hidden;
+}
+
+.top-section {
+    padding: 40px 48px 38px;
+}
+
+.pageviews-price {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 38px;
+}
+
+.pageviews {
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+}
+
+.price-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.price {
+    font-size: 40px;
+    font-weight: 800;
+    color: hsl(227, 35%, 25%);
+    letter-spacing: -1px;
+}
+
+.month {
+    font-size: 16px;
+}
+
+.mobile-price {
+    display: none;
+}
+
+.slider-container {
+    margin-bottom: 46px;
+}
+
+.slider {
+    width: 100%;
+    height: 8px;
+    border-radius: 999px;
+    outline: none;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    transition: 0.3s ease;
+    background: linear-gradient(to right,
+            hsl(174, 77%, 80%) 0%,
+            hsl(174, 77%, 80%) 50%,
+            hsl(224, 65%, 95%) 50%,
+            hsl(224, 65%, 95%) 100%);
+}
+
+.slider::-webkit-slider-thumb {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    background:
+        url("images/icon-slider.svg") no-repeat center,
+        hsl(174, 86%, 45%);
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow:
+        0 18px 32px rgba(16, 216, 196, 0.45),
+        0 0 20px rgba(16, 216, 196, 0.25);
+}
+
+.slider::-webkit-slider-thumb:hover {
+    transform: scale(1.05);
+    background:
+        url("images/icon-slider.svg") no-repeat center,
+        hsl(174, 77%, 55%);
+}
+
+.billing {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 14px;
+    padding-right: 17px;
+    font-size: 12px;
+}
+
+.switch {
+    position: relative;
+    width: 43px;
+    height: 22px;
+    flex-shrink: 0;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.toggle-slider {
+    position: absolute;
+    inset: 0;
+    background: hsl(223, 50%, 87%);
+    border-radius: 999px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.toggle-slider:hover {
+    background: hsl(174, 77%, 70%);
+}
+
+.toggle-slider::before {
+    content: "";
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    left: 4px;
+    top: 4px;
+    background: white;
+    border-radius: 50%;
+    transition: 0.25s;
+}
+
+.switch input:checked+.toggle-slider {
+    background: hsl(174, 86%, 45%);
+}
+
+.switch input:checked+.toggle-slider::before {
+    transform: translateX(21px);
+}
+
+.discount {
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: hsl(14, 92%, 95%);
+    color: hsl(15, 100%, 70%);
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.mobile-discount {
+    display: none;
+}
+
+.bottom-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 31px 44px 33px 48px;
+    border-top: 1px solid hsl(224, 65%, 95%);
+}
+
+.features {
+    list-style: none;
+}
+
+.features li {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 10px;
+    font-size: 12px;
+}
+
+.features li:last-child {
+    margin-bottom: 0;
+}
+
+.trial-btn {
+    width: 170px;
+    height: 41px;
+    border: none;
+    border-radius: 999px;
+    background: hsl(227, 35%, 25%);
+    color: hsl(226, 100%, 87%);
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.trial-btn:hover {
+    color: white;
+    transform: translateY(-1px);
+    background: hsl(227, 35%, 20%);
+}
+
+/* POPUP */
+
+.popup-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(16, 24, 40, 0.45);
+    backdrop-filter: blur(6px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s ease;
+    z-index: 1000;
+}
+
+.popup-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.popup-card {
+    width: 100%;
+    max-width: 380px;
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(14px);
+    border-radius: 24px;
+    padding: 38px 30px;
+    text-align: center;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.18);
+    transform: translateY(20px);
+    transition: 0.3s ease;
+}
+
+.popup-overlay.active .popup-card {
+    transform: translateY(0);
+}
+
+.success-icon {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: linear-gradient(135deg,
+            hsl(174, 86%, 45%),
+            hsl(174, 77%, 60%));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 34px;
+    font-weight: 800;
+    color: white;
+    box-shadow: 0 18px 30px rgba(16, 216, 196, 0.35);
+}
+
+.popup-card h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+    color: hsl(227, 35%, 25%);
+}
+
+.popup-text {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+.popup-plan {
+    background: hsl(230, 100%, 99%);
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#popup-views {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+#popup-price {
+    font-size: 24px;
+    font-weight: 800;
+    color: hsl(227, 35%, 25%);
+}
+
+.close-popup {
+    width: 100%;
+    height: 48px;
+    border: none;
+    border-radius: 999px;
+    background: hsl(174, 86%, 45%);
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.close-popup:hover {
+    transform: translateY(-1px);
+    background: hsl(174, 77%, 40%);
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 88px 24px 32px;
+    }
+
+    .heading {
+        margin-bottom: 64px;
+    }
+
+    .heading h1 {
+        font-size: 20px;
+    }
+
+    .heading p {
+        font-size: 13px;
+    }
+
+    .pricing-card {
+        max-width: 327px;
+    }
+
+    .top-section {
+        padding: 34px 24px 38px;
+    }
+
+    .pageviews-price {
+        justify-content: center;
+        margin-bottom: 36px;
+    }
+
+    .pageviews {
+        font-size: 12px;
+    }
+
+    .desktop-price {
+        display: none;
+    }
+
+    .mobile-price {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 34px;
+    }
+
+    .price {
+        font-size: 32px;
+    }
+
+    .month {
+        font-size: 14px;
+    }
+
+    .slider-container {
+        margin-bottom: 38px;
+    }
+
+    .billing {
+        justify-content: center;
+        gap: 10px;
+        padding-right: 0;
+        margin-left: 10px;
+    }
+
+    .desktop-discount {
+        display: none;
+    }
+
+    .mobile-discount {
+        display: inline-block;
+    }
+
+    .bottom-section {
+        flex-direction: column;
+        gap: 32px;
+        padding: 24px 24px 32px;
+        text-align: center;
+    }
+
+    .features li {
+        justify-content: center;
+    }
+
+    .popup-card {
+        padding: 34px 24px;
+    }
+
+    .popup-card h2 {
+        font-size: 24px;
+    }
+}
